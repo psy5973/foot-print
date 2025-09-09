@@ -1,8 +1,8 @@
-package com.footprint.domain.user.controller;
+package com.studev.domain.user.controller;
 
-import com.footprint.domain.user.request.UserRequest;
-import com.footprint.domain.user.response.UserResponse;
-import com.footprint.domain.user.service.UserService;
+import com.studev.domain.user.request.UserRequest;
+import com.studev.domain.user.response.UserResponse;
+import com.studev.domain.user.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;

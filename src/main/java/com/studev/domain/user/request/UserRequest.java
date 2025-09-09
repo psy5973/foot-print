@@ -1,6 +1,6 @@
-package com.footprint.domain.user.request;
+package com.studev.domain.user.request;
 
-import com.footprint.domain.user.entities.User;
+import com.studev.domain.user.entities.User;
 import lombok.Getter;
 import lombok.Setter;
 

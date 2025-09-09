@@ -1,14 +1,18 @@
-package com.footprint.domain.user.service;
+package com.studev.domain.user.service;
 
-import com.footprint.domain.user.entities.User;
-import com.footprint.domain.user.request.UserRequest;
-import com.footprint.domain.user.response.UserResponse;
+import com.studev.domain.user.entities.User;
+import com.studev.domain.user.repository.UserRepository;
+import com.studev.domain.user.request.UserRequest;
+import com.studev.domain.user.response.UserResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
 public class UserService {
+
+    private final UserRepository userRepository;
+
     public UserResponse signUp(UserRequest request) {
 
 
@@ -19,7 +23,9 @@ public class UserService {
 //            return RuntimeException("");
 //        }
 
-//        User user = request.toEntity();
+        User user = request.toEntity();
+
+        userRepository.save(user);
 
         return null;
     }
