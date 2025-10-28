@@ -1,4 +1,4 @@
-package com.studev.domain.user.entities;
+package com.studev.user.entities;
 
 
 
